@@ -1,0 +1,53 @@
+C'est une excellente nouvelle que vous ayez pu tester l'application sur Expo et en APK ! Même si le code avait des dépendances mobiles, nous avons réussi à isoler la logique de connexion directe que vous souhaitiez.
+
+Passons maintenant à l'aspect visuel de votre application **EduPay RDC**. Pour une application de gestion de frais scolaires, vous avez besoin de visuels qui inspirent la confiance, le professionnalisme, et qui rappellent l'éducation et la RDC.
+
+Voici une liste des ressources graphiques essentielles et les prompts précis que vous pouvez utiliser pour les générer :
+
+---
+
+## ?? Ressources Graphiques Essentielles pour EduPay RDC
+
+Pour donner une identité forte à votre application, je recommande de vous concentrer sur quatre éléments clés.
+
+### 1. Logo Principal de l'Application (Icône)
+
+C'est l'image qui apparaîtra sur l'écran d'accueil de l'utilisateur (le favicon) et dans le Play Store/App Store. Il doit être simple, identifiable et représenter les deux thèmes centraux : **Éducation/Scolaire** et **Paiement/Finance**.
+
+| Élément | Description | Prompt de Génération (Style minimaliste/moderne) |
+| :--- | :--- | :--- |
+| **Icône du Logo (512x512)** | Une icône simple combinant un symbole scolaire (ex: livre, diplôme) avec un élément financier (ex: pièce, jeton, signe dollar/CDF). Les couleurs doivent inclure le vert foncé (croissance, éducation) et l'or/jaune (finance, réussite). | A modern, simple, flat vector icon combining an open book or a graduation cap with a subtle currency symbol or a payment token inside, set on a dark green background. **Minimalist, clean lines, high contrast.** |
+| **Motif RDC (Optionnel)** | Une version de l'icône intégrant subtilement des couleurs du drapeau congolais (bleu, jaune/or, rouge) ou un motif géométrique inspiré de la culture congolaise, tout en restant professionnel. | A clean icon for a financial education app in the Congo. The design should subtly feature the colors blue and yellow/gold, reflecting the DRC flag, combined with a stylized shield representing safety. **Corporate identity.** |
+
+---
+
+### 2. Écran d'Accueil / Arrière-plans (Splash Screen)
+
+L'écran de démarrage est la première chose que l'utilisateur voit. Il doit être apaisant et professionnel.
+
+| Élément | Description | Prompt de Génération (Style apaisant et professionnel) |
+| :--- | :--- | :--- |
+| **Image de Fond Abstrait** | Un fond abstrait, doux et flou, utilisant la couleur principale de votre application (probablement un **vert émeraude ou forêt**) avec des touches de bleu foncé ou de blanc pour symboliser la clarté et la croissance. | Abstract digital background with smooth, flowing gradients in **dark green and emerald**, suggesting growth and security. Soft bokeh effect, professional and modern. |
+| **Motif Scolaire Subtil** | Un motif en filigrane (watermark) discret de livres ou de stylos en arrière-plan pour renforcer le thème de l'éducation. | Subtle, light grey digital watermark pattern of minimalist school symbols (notebooks, pencils) repeating on a solid dark green background. **Minimalist, corporate.** |
+
+---
+
+### 3. Icônes d'Éléments d'Interface (Icônes pour le Tableau de Bord)
+
+Bien que vous utilisiez probablement des librairies comme `lucide-react` ou `@expo/vector-icons`, il est utile d'avoir des prompts si vous souhaitez des icônes de style personnalisé pour les sections clés du tableau de bord.
+
+| Section | Icône / Représentation | Prompt de Génération (Style Ligne/Outline) |
+| :--- | :--- | :--- |
+| **Enfants/Élèves** | Un groupe de deux ou trois silhouettes stylisées (personnes) ou des têtes d'enfants. | **Minimalist line icon:** A simple outline of two stylized children's heads in profile, suggesting family or pupils. |
+| **Frais en Attente** | Une pile de pièces/billets avec une flèche montante ou une horloge, symbolisant une dépense à venir. | **Flat vector icon:** A stylized wallet or stack of Congolese Franc notes (CDF symbol) with a small clock icon overlaid in the corner, colored in deep orange. |
+| **Paiement/Historique** | Une main tendue vers un terminal de paiement ou un reçu de transaction. | **Outline icon:** A hand holding a payment card or a stylized receipt, indicating successful payment history. |
+
+---
+
+### 4. Bannières et Images pour la Vitrine (App Store)
+
+Ces images doivent montrer l'application en action et attirer les utilisateurs.
+
+| Élément | Description | Prompt de Génération |
+| :--- | :--- | :--- |
+| **Bannière Principale** | Image montrant la simplicité de l'acte de payer les frais scolaires. Mettre l'accent sur le côté **local RDC**. | A stylish young African parent (in Kinshasa, DRC setting) smiling and confidently using a mobile app to pay school fees on a smartphone. Focus on ease and trust. Background features educational imagery like a classroom or chalkboard. **High-quality photo-realistic, focus on lighting and modern style.** |

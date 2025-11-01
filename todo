@@ -1,0 +1,18 @@
+Super 👍 Maintenant qu’on a posé ton front, attaquons la **logique backend** pour **EduPay RDC**.
+Le backend, c’est ce qui alimente ton app avec :
+
+* **les données (parents, enfants, frais scolaires, paiements)**
+* **la logique métier (auth, gestion des frais, historique, notifications, etc.)**
+
+---
+
+## 🎯 Objectifs du backend
+
+Ton backend doit permettre de :
+
+1. **Gérer les utilisateurs (parents)** : inscription, connexion, authentification.
+2. **Gérer les enfants** : ajout, liste, mise à jour.
+3. **Gérer les frais scolaires** : consultation, statut (en attente, payé, en retard).
+4. **Gérer les paiements** : simulation de paiements (ex : Mobile Money), suivi.
+5. **Envoyer les données** au front-end (ton app Expo).
+admin@edupayrdc.com / admin123
